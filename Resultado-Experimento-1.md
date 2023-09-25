@@ -13,6 +13,8 @@
   - [csv resumen](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/jmeter/summary.csv)
   - [análisis de los resultados](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/jmeter/analysis.ipynb)
 
+- [Postman Collection](https://www.postman.com/warped-astronaut-460688/workspace/group-20-experiment/collection/20307148-92d23f05-b011-477e-afbe-e9459ba6348a?action=share&creator=20307148&active-environment=20307148-bee2fa22-20de-4534-b0e0-5e668ac0563f)
+
  
 
 **Conclusión**:  
