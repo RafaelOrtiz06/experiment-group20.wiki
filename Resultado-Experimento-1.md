@@ -5,7 +5,7 @@
 | Nivel de incertidumbre | ALTO |
 
 **Ejecución**:  
-- Se creó un microservicio de prueba, este contiene un endpoint que devuelve datos mock. [microservicio offers de prueba](https://github.com/RafaelOrtiz06/experiment-group20/tree/main/offers).  
+- Se creó un [microservicio de prueba](https://github.com/RafaelOrtiz06/experiment-group20/tree/main/offers), este contiene un endpoint que devuelve datos mock.  
 - Se creó un cluster en [kubernetes](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/infrastructure/k8s/cluster.ts). Un [ingress](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/k8s-deployment.yml) que sirve como punto de entrada hacia los servicios  y se crearon reglas de [autoscaling](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/k8s-autoscale.yml) para el servicio en cuestión
 - Se implementaron pruebas de stress con 100 usuarios concurrentes mediante la herramienta jmeter. [Template usado en jmeter](https://github.com/RafaelOrtiz06/experiment-group20/blob/main/jmeter/Group%2020%20-%20Experiment.jmx)
 - Se analizaron los resultados obtenidos de las pruebas de stress:
