@@ -11,4 +11,9 @@
 
 **Conclusión**:
 Con las pruebas realizadas se pudo evidenciar que con la herramienta JWT, se puede de una manera eficiente y segura, crear tokens de acceso con tiempos de expiración y la información requerida por el sistema para evitar ataques de suplantación de identidad y elevación de privilegios.  
-Por lo tanto, se concluye que el experimento fue exitoso y se hará uso de lo planteado en el experimento para el desarrollo del proyecto para hacer frente a la escalabilidad requerida para el proyecto.
+Por lo tanto, se concluye que el experimento fue exitoso y se hará uso de lo planteado en el experimento para el desarrollo del proyecto para hacer frente a la escalabilidad requerida para el proyecto. Se adjuntan pantallazos de las pruebas realizadas con la colección de postman compartida en el apartado de ejecución:
+
+![image](https://github.com/RafaelOrtiz06/experiment-group20/assets/98363516/1ec5845d-326a-4a6d-a739-f262c46a9871)
+![image](https://github.com/RafaelOrtiz06/experiment-group20/assets/98363516/feb4a8a7-63c9-42e3-9e08-bac62578dc0c)
+![image](https://github.com/RafaelOrtiz06/experiment-group20/assets/98363516/561f936b-5ec9-438f-8822-0e7b8fd0a15d)
+![image](https://github.com/RafaelOrtiz06/experiment-group20/assets/98363516/68281af5-3a50-4588-8cca-5314f3df1d2c)
