@@ -20,4 +20,4 @@ Con el análisis de los datos exportados de la prueba, se puede evidenciar que l
 
 ![output](https://github.com/RafaelOrtiz06/experiment-group20/assets/98363516/5fd176a1-7616-4181-9e90-9fba3bdfa0dc)
 
-Por lo tanto, se concluye que el experimento fue exitoso y se hará uso de lo planteado para el desarrollo del proyecto para hacer frente a la escalabilidad requerida para el proyecto.
+Por lo tanto, se concluye que el experimento fue exitoso y se hará uso de lo planteado en el experimento para el desarrollo del proyecto para hacer frente a la escalabilidad requerida para el proyecto.
